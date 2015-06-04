@@ -1,4 +1,4 @@
-# Welcome to the Aight wiki!
+# Process book
 
 ### June 6th 2015
 This is the first entry of the process book.
