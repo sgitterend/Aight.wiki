@@ -1,0 +1,14 @@
+# Welcome to the Aight wiki!
+
+### June 6th 2015
+This is the first entry of the process book.
+
+I've decided that I want to keep the user experience as simple as possible. That means: no involved profiles, no messaging possibilities, no events in the future, no events on other locations.
+The power of this app is that it is all about right now.
+
+I'm unsure whether people should be able to set a picture for their event or it should be just plain text.
+
+So far I haven't figured out a way to create accounts to enable log ins, nor have I even been able to run my app showing a google maps screen.
+Conclusions so far: I've got a long way to go.
+
+___
