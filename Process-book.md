@@ -1,6 +1,6 @@
 # Process book
 
-### June 6th 2015
+### June 5th 2015
 This is the first entry of the process book.
 
 I've decided that I want to keep the user experience as simple as possible. That means: no involved profiles, no messaging possibilities, no events in the future, no events on other locations.
