@@ -12,3 +12,5 @@ So far I haven't figured out a way to create accounts to enable log ins, nor hav
 Conclusions so far: I've got a long way to go.
 
 ___
+### June 8th 2015
+Started figuring out how parse works. Turns out they have a tutorial app that is really similar to my intended app. To me, it's good and bad news. The good news is that it will be easier for me to implement, the bad news is that my idea is less original now.
