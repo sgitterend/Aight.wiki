@@ -20,3 +20,6 @@ ___
 "Congrats! You saved your first object:"
 I sure hope this is going to turn out to be an s shaped learning curve.
 
+I wanted to use the location layer and add:
+    mMap.setMyLocationEnabled(true);
+But couldn't find the instance of the map to put it in. After dissertation with Ben I decided to rebuild the app from scratch, because the way the folders were set up and the way the map was instantiated was unclear to both of us.
