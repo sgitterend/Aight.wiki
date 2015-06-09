@@ -14,3 +14,9 @@ Conclusions so far: I've got a long way to go.
 ___
 ### June 8th 2015
 Started figuring out how parse works. Turns out they have a tutorial app that is really similar to my intended app. To me, it's good and bad news. The good news is that it will be easier for me to implement, the bad news is that my idea is less original now.
+
+___
+### June 9the 2015
+"Congrats! You saved your first object:"
+I sure hope this is going to turn out to be an s shaped learning curve.
+
