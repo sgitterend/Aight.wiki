@@ -16,10 +16,15 @@ ___
 Started figuring out how parse works. Turns out they have a tutorial app that is really similar to my intended app. To me, it's good and bad news. The good news is that it will be easier for me to implement, the bad news is that my idea is less original now.
 
 ___
-### June 9the 2015
+### June 9th 2015
 "Congrats! You saved your first object:"
 I sure hope this is going to turn out to be an s shaped learning curve.
 
 I wanted to use the location layer and add:
     mMap.setMyLocationEnabled(true);
 But couldn't find the instance of the map to put it in. After dissertation with Ben I decided to rebuild the app from scratch, because the way the folders were set up and the way the map was instantiated was unclear to both of us.
+
+### June 10th 2015
+Thanks to a patiently helping Joram I've been able to store locations on my Parse database and retrieve them using a query. They are currently logged but in the future I want the map to show each of the events with the corresponding info.
+
+I've started building a material design floating action button (FAB) but up until now this didn't give me errors but it did give me a crashing app.
