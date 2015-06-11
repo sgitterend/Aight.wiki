@@ -32,4 +32,5 @@ I used https://developer.android.com/samples/FloatingActionButtonBasic/index.htm
 
 ### June 11th 2015
 Finally got a working FAB button and it looks FABulous! A lot of things were hard for me on the way. The drawable folders for instance are set up wrong when you create a project in android studio (different dpi are children of drawable folder and should be siblings). I had to set up a new type of layout (FrameLayout) to get this all working.
+
 Started working on the CreateEvent activity.
