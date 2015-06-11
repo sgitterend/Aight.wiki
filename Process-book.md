@@ -30,3 +30,6 @@ Thanks to a patiently helping Joram I've been able to store locations on my Pars
 I've started building a material design floating action button (FAB) but up until now this didn't give me errors but it did give me a crashing app.
 I used https://developer.android.com/samples/FloatingActionButtonBasic/index.html as an example but was unable to extract it from there, since it needs a minimum sdk of 20 and I want my app to have 9.
 
+### June 11th 2015
+Finally got a working FAB button and it looks FABulous! A lot of things were hard for me on the way. The drawable folders for instance are set up wrong when you create a project in android studio (different dpi are children of drawable folder and should be siblings). I had to set up a new type of layout (FrameLayout) to get this all working.
+Started working on the CreateEvent activity.
