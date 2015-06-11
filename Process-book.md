@@ -28,3 +28,5 @@ But couldn't find the instance of the map to put it in. After dissertation with 
 Thanks to a patiently helping Joram I've been able to store locations on my Parse database and retrieve them using a query. They are currently logged but in the future I want the map to show each of the events with the corresponding info.
 
 I've started building a material design floating action button (FAB) but up until now this didn't give me errors but it did give me a crashing app.
+I used https://developer.android.com/samples/FloatingActionButtonBasic/index.html as an example but was unable to extract it from there, since it needs a minimum sdk of 20 and I want my app to have 9.
+
