@@ -33,4 +33,7 @@ I used https://developer.android.com/samples/FloatingActionButtonBasic/index.htm
 ### June 11th 2015
 Finally got a working FAB button and it looks FABulous! A lot of things were hard for me on the way. The drawable folders for instance are set up wrong when you create a project in android studio (different dpi are children of drawable folder and should be siblings). I had to set up a new type of layout (FrameLayout) to get this all working.
 
-Started working on the CreateEvent activity. Gradle build now sometimes takes almost three minutes. Which is really annoying.
+Started working on the CreateEvent activity. Gradle build now sometimes takes almost three minutes. Which is really annoying. Got the following things in CreateEvent so far:
+- EditText box for description of activity  with max input of 140 chars and/or 5 lines
+- Slider to select duration of event (between 1 and 90 minutes with 5 min incrementer (1,5, 10 etc))
+- counter for chars left (not working yet)
