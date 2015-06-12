@@ -37,3 +37,12 @@ Started working on the CreateEvent activity. Gradle build now sometimes takes al
 - EditText box for description of activity  with max input of 140 chars and/or 5 lines
 - Slider to select duration of event (between 1 and 90 minutes with 5 min incrementer (1,5, 10 etc))
 - counter for chars left (not working yet)
+
+### June 12th 2015
+All of a sudden my gradle build failed today and I could not understand why. I've changed the way it is called for by making it specific.
+    compile fileTree(dir: 'libs', include: 'bolts-android-1.2.0.jar')
+It currently looks like this, because the general way of calling (com.parse.bolts etc) was not working.
+
+
+- Got a partly working charcounter (space resets currently)
+- Aight button in CreateEvent activity now sends data to parse, but it currently is dummy data.
