@@ -46,3 +46,9 @@ It currently looks like this, because the general way of calling (com.parse.bolt
 
 - Got a partly working charcounter (space resets currently)
 - Aight button in CreateEvent activity now sends data to parse, but it currently is dummy data.
+
+### June 13th
+- charcounter works
+- Data is correctly sent to parse. i.e. activity description, user, location and duration.
+- improved material design (primarycolor and primarycolordark are now integrated in systemUI)
+- added custom 'current location' button that is very like google maps' own button, to make it feel natural for the user.
