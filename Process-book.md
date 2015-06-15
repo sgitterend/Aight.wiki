@@ -52,3 +52,16 @@ It currently looks like this, because the general way of calling (com.parse.bolt
 - Data is correctly sent to parse. i.e. activity description, user, location and duration.
 - improved material design (primarycolor and primarycolordark are now integrated in systemUI)
 - added custom 'current location' button that is very like google maps' own button, to make it feel natural for the user.
+
+### June 14th
+- minor upgrades on look and feel
+
+### June 15th
+- query function now works
+- map only shows 'active' events, and expiry time
+This took a very long time to achieve. I tried working with joda-time but I kept getting errors after 2 hours of trying. So I came up with a solution that was using java's own date and time functions.
+
+minor changes:
+- custom icon for event used + other icons for buttons
+- moved 'current location' button to top right
+- changed max length of description to 40, because 140 seemed to long
