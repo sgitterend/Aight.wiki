@@ -65,3 +65,10 @@ minor changes:
 - custom icon for event used + other icons for buttons
 - moved 'current location' button to top right
 - changed max length of description to 40, because 140 seemed to long
+
+### June 16th
+- Started working on login functionality using Parse
+- Worked on a new type of view for events to be displayed in
+- Figuring out how to refresh the geopoints every x seconds.
+
+I got nothing to actually work today except for a welcome activity which allows the user to select either 'log in' or 'sign up', which is frustratingly little compared to what I wanted to get done
