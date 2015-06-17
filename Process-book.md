@@ -82,3 +82,4 @@ I got nothing to actually work today except for a welcome activity which allows 
 
 
 - Created a LogOut button, logging the user out and taking him back to the welcome activity
+- Marker now shows actual username that is stored along on the parsegeopoint.
