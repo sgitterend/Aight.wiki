@@ -75,6 +75,7 @@ I got nothing to actually work today except for a welcome activity which allows 
 
 ### June 17th
 - Parse login function taken from AnyWall is working! It uses three activities:
+
 1. LoggedInCheck: looks if a user is signed in, shows welcome screen if not and shows mapview if true.
 2. LogIn: Allows an existing user to log in
 3. SignUp: Allows a user to create an account
