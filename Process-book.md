@@ -72,3 +72,6 @@ minor changes:
 - Figuring out how to refresh the geopoints every x seconds.
 
 I got nothing to actually work today except for a welcome activity which allows the user to select either 'log in' or 'sign up', which is frustratingly little compared to what I wanted to get done
+
+### June 17th
+- Parse login function taken from AnyWall is working!
