@@ -89,4 +89,4 @@ I got nothing to actually work today except for a welcome activity which allows 
 - When a user has location services turned off and tries to get current location or create an event, he is promp
 - Markers now get refreshed every 15 seconds, so that minutes left is displayed correctly.
 - Tried to get different users to get a different hue marker, but this is only possible with the defaultmarker which looks really bad.
-- Worked on custom marker infowindow
+- Worked on custom marker infowindow but reverted back because I couldn't get it to work... 
