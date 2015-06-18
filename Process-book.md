@@ -83,3 +83,10 @@ I got nothing to actually work today except for a welcome activity which allows 
 
 - Created a LogOut button, logging the user out and taking him back to the welcome activity
 - Marker now shows actual username that is stored along on the parsegeopoint.
+
+### June 18th
+- Got a new locationlistener, taken from an answer from stackoverflow (appearently [hundreds of people](http://stackoverflow.com/questions/3145089/what-is-the-simplest-and-most-robust-way-to-get-the-users-current-location-in-a/3145655#3145655) faced the same struggle I went through today.
+- When a user has location services turned off and tries to get current location or create an event, he is promp
+- Markers now get refreshed every 15 seconds, so that minutes left is displayed correctly.
+- Tried to get different users to get a different hue marker, but this is only possible with the defaultmarker which looks really bad.
+- Worked on custom marker infowindow
