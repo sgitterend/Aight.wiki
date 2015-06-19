@@ -94,3 +94,12 @@ I got nothing to actually work today except for a welcome activity which allows 
 ### June 19th
 - Removed the nice ripple effect from the FAB's to make the app better backward compatible
 - "Congrats! You sent your first push notification.", this is huge! I hope that it'll work before the presentations.
+
+###### Outlook for final week
+- Will look into using cloudcode for sending notifications when the app is turned off (distance dependent).
+- Query only events that are near current user location (look at how anywall has done this)
+- What is needed for this app to be backwards compatible to android 2.3 (API 9).
+ 1. Use @targetAPI to give FAB buttons a layout that uses the ripple effect for example.
+ 2. Use samsung galaxy s1 to debug for older android versions.
+- Look into possibility to get the app in the play store.
+- Refactor the hell out of it
