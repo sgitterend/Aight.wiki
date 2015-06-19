@@ -90,3 +90,7 @@ I got nothing to actually work today except for a welcome activity which allows 
 - Markers now get refreshed every 15 seconds, so that minutes left is displayed correctly.
 - Tried to get different users to get a different hue marker, but this is only possible with the defaultmarker which looks really bad.
 - Worked on custom marker infowindow but reverted back because I couldn't get it to work... 
+
+### June 19th
+- Removed the nice ripple effect from the FAB's to make the app better backward compatible
+- "Congrats! You sent your first push notification.", this is huge! I hope that it'll work before the presentations.
