@@ -103,5 +103,6 @@ I got nothing to actually work today except for a welcome activity which allows 
  2. Use samsung galaxy s1 to debug for older android versions.
 - Look into possibility to get the app in the play store.
 - Refactor the hell out of it
+
 ### June 20th
 - Created launcher icon and push notification icon and implemented them in the app. Took all afternoon but they look sweet!
