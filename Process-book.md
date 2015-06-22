@@ -105,3 +105,7 @@ I got nothing to actually work today except for a welcome activity which allows 
 
 ### June 20th
 - Created launcher icon and push notification icon and implemented them in the app. Took all afternoon but they look sweet!
+
+### June 21st
+- Checking for version lollipop to make statusbar transparent, making it backward compatible.
+- Now showing a progressdialog when a user taps the createEvent button, to keep them patient.
