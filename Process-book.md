@@ -107,5 +107,13 @@ I got nothing to actually work today except for a welcome activity which allows 
 - Created launcher icon and push notification icon and implemented them in the app. Took all afternoon but they look sweet!
 
 ### June 21st
+- Worked on a pushbroadcastreceiver to change color of notification, but thus far it isn't working
+
+### June 22nd
 - Checking for version lollipop to make statusbar transparent, making it backward compatible.
 - Now showing a progressdialog when a user taps the createEvent button, to keep them patient.
+
+### June 23rd
+- Looked at a strange bug with Ben, some strict mode error appeared and my app kept shutting down when running in the background.
+- Got no bugs any more since implementing an Application class, which initializes Parse in its oncreate, thereby omitting ever calling a parse function prior to initialization.
+- removed pushbroadcastreceiver, as I couldn't get it to work.
