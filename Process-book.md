@@ -117,3 +117,14 @@ I got nothing to actually work today except for a welcome activity which allows 
 - Looked at a strange bug with Ben, some strict mode error appeared and my app kept shutting down when running in the background.
 - Got no bugs any more since implementing an Application class, which initializes Parse in its oncreate, thereby omitting ever calling a parse function prior to initialization.
 - removed pushbroadcastreceiver, as I couldn't get it to work.
+
+### June 24th
+- After a long struggle with the Github gods, I reverted back my erronous last edits of yesterday.
+- With the help of Jelle I was finally able to implement a function that shows the distance in the push notification.
+- Struggled a lot for the so manieth time to try to use google's locationlistener, but I have always failed in implementing it, and also today I have to stick with the MyLocation class.
+
+### June 25th
+- Refactored some code,improving efficiency and taking obsolete/double code out.
+- User location is now stored on user object and saved to parse as part of the runnable.
+- Improved feel, by showing new activities instantly while storing data runs in the background.
+- With a good deal of help from Joram I was able to get Parse cloud notifications to be sent from the server, which is really cool but also makes a lot of my previous work on location and distances in the app obsolete.
