@@ -130,3 +130,7 @@ I got nothing to actually work today except for a welcome activity which allows 
 - With a good deal of help from Joram I was able to get Parse cloud notifications to be sent from the server, which is really cool but also makes a lot of my previous work on location and distances in the app obsolete.
 - Created new pushnotification icon
 - tested on samsung galaxy s1 and working!
+
+### June 26th
+- final tweaks
+- REPORT.md
